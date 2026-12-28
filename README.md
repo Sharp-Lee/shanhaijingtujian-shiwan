@@ -4,4 +4,4 @@
 
 圈合上时点一下，接住神兽的招；破了甲，照箭头划剑。
 
-第三方内容：three.js（MIT），许可全文在 `licenses/`。画里的字用 Yuji Boku（SIL OFL 1.1）写成，其中「夔」一字用 Ma Shan Zheng（SIL OFL 1.1）。
+第三方内容：three.js（MIT），许可全文在 `licenses/`。画里的字用 Yuji Boku（SIL OFL 1.1）写成，其中「夔」用 Ma Shan Zheng，「狍」「鴞」用 LXGW WenKai TC（都是 SIL OFL 1.1）。
